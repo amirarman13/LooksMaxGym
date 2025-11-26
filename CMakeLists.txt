@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD 17)
 # Use MySQL Connector/C++ package
 find_package(mysql-concpp REQUIRED)
 
-file(GLOB_RECURSE SOURCES "src/*.cpp" "src/*.h")
+file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS "src/*.cpp" "src/*.h")
 
 add_executable(LooksMaxGym ${SOURCES})
 
